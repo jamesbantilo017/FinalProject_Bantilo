@@ -1,0 +1,90 @@
+/* Root Wrapper */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: lavender;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2d2d2d;
+  scroll-behavior: smooth;
+}
+
+/* === Navbar === */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  background-color: #a3bffa; /* Sky Blue */
+  padding: 1rem 0;
+  box-shadow: 0 4px 10px rgba(100, 100, 255, 0.2);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  text-shadow: 1px 1px 4px #ff69b4; /* Soft pink shadow */
+}
+
+/* Links & Buttons */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+/* Nav Button (Lavender Theme) */
+.nav-button {
+  padding: 8px 16px;
+  background-color: #ff69b4;       /* Soft Pink */
+  color: white;
+  border: 2px solid #ff69b4;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+  background-color: #ffffff;       /* White on hover */
+  color: #ff69b4;
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+  transform: scale(1.05);
+}
+
+/* Show Details Button (Sunshine Yellow Theme) */
+.show-details-button {
+  padding: 10px 20px;
+  background-color: #fcd34d;      /* Sunshine Yellow */
+  color: white;
+  border: 2px solid #fcd34d;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.show-details-button:hover {
+  background-color: #ffffff;       /* White on hover */
+  color: #fcd34d;
+  box-shadow: 0 4px 12px rgba(252, 211, 77, 0.3);
+  transform: scale(1.05);
+}
